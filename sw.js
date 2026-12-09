@@ -1,4 +1,4 @@
-const CACHE = "tree-tools-davy-v6";
+const CACHE = "tree-tools-davy-v7";
 const ASSETS = [
   "./",
   "./index.html",
